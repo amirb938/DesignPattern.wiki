@@ -1,6 +1,11 @@
-  [Design Pattern](https://github.com/amirb938/DesignPattern/wiki/Design-Pattern)
+     
+  **Design Pattern**
+* [Introduction](https://github.com/amirb938/DesignPattern/wiki/Design-Pattern)
 
-  **Structural**
+**Structural**
 
->  [Proxy](https://github.com/amirb938/DesignPattern/wiki/Proxy)
+*  [Proxy](https://github.com/amirb938/DesignPattern/wiki/Proxy)
+
+**Creational**
  
+**Behavioral**
