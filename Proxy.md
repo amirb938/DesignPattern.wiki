@@ -15,6 +15,7 @@
 توضیحات
 
 ## مثال یک
+توضیحات
 <div dir="ltr">
 
 ```java
@@ -92,7 +93,7 @@ public class ProxyPatternClient {
 ```
 
 </div>
-توضیحات
+
 
 ## مثال دو
 
