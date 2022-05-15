@@ -5,6 +5,12 @@
 
 توضیحات
 
+<div align="center">
+
+![this is an image](https://github.com/amirb938/DesignPattern/blob/master/a.png)
+
+</div>
+
 
 ## کاربرد
 * Lazy initialization یا Virtual Proxy
