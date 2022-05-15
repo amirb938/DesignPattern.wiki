@@ -16,3 +16,11 @@
 **Behavioral**
 
 *  [Test](https://github.com/amirb938/DesignPattern/wiki/Test)
+
+
+
+
+**Template**
+
+*  [Template01](https://github.com/amirb938/DesignPattern/wiki/template)
+
