@@ -15,7 +15,7 @@
  
 **Behavioral**
 
-*  [Test](https://github.com/amirb938/DesignPattern/wiki/Test)
+*  [Strategy](https://github.com/amirb938/DesignPattern/wiki/Strategy)
 
 
 
