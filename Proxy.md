@@ -39,7 +39,8 @@
 2. پاسخ از سمت سرویس دهنده ممکن است به تاخیر بیافتد.
 
 ## مثال یک
-توضیحات
+ دسترسیِ کارمندای یه شرکت به اینترنت
+
 <div dir="ltr">
 
 ```java
@@ -121,7 +122,102 @@ public class ProxyPatternClient {
 
 ## مثال دو
 
-توضیحات
+بارگیری عکس و کش کردن آن
+
+<div dir="ltr">
+
+```java
+public interface Image {
+   void display();
+}
+
+
+```
+</div>
+
+<div dir="ltr">
+
+```java
+public class RealImage implements Image {
+
+   private String fileName;
+
+   public RealImage(String fileName){
+      this.fileName = fileName;
+      loadFromDisk(fileName);
+   }
+
+   @Override
+   public void display() {
+      System.out.println("Displaying " + fileName);
+   }
+
+   private void loadFromDisk(String fileName){
+      System.out.println("Loading " + fileName);
+   }
+}
+
+
+```
+</div>
+
+<div dir="ltr">
+
+```java
+public class ProxyImage implements Image{
+
+   private RealImage realImage;
+   private String fileName;
+
+   public ProxyImage(String fileName){
+      this.fileName = fileName;
+   }
+
+   @Override
+   public void display() {
+      if(realImage == null){
+         realImage = new RealImage(fileName);
+      }
+      realImage.display();
+   }
+}
+
+
+```
+</div>
+
+<div dir="ltr">
+
+```java
+public class ProxyPatternDemo {
+	
+   public static void main(String[] args) {
+      Image image = new ProxyImage("test_10mb.jpg");
+
+      //image will be loaded from disk
+      image.display(); 
+      System.out.println("");
+      
+      //image will not be loaded from disk
+      image.display(); 	
+   }
+}
+
+
+```
+</div>
+
+<div dir="ltr">
+
+```java
+Loading test_10mb.jpg
+Displaying test_10mb.jpg
+
+Displaying test_10mb.jpg
+
+
+```
+</div>
 
 
 </div>
