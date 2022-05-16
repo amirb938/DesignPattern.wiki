@@ -13,11 +13,12 @@
 
 
 ## کاربرد
-* Lazy initialization یا Virtual Proxy
+
 * کنترل دسترسی یا Protection Proxy
-*  اجرای لوکال یک سرویس از راه دور یا Remote Proxies
 * لاگ گیری در برنامه یاLogging Proxy
 * Caching proxy
+*  اجرای لوکال یک سرویس از راه دور یا Remote Proxies
+* Lazy initialization یا Virtual Proxy
 * مرجع هوشمند
 
 توضیحات
