@@ -1,7 +1,7 @@
 <div dir="rtl">
 
 
-## SOLID
+## S O L I D
 
 * Single Responsibility Principle
 
