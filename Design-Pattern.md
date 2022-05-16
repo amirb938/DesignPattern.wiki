@@ -5,6 +5,7 @@
 
 این الگوها ابتدا توسط **کریستوف الکساندر** ارائه شد و سپس از سوی گروهی موسوم به   **Gang of Four** (GOF) مورد طبقه‌بندی قرار گرفت و تحت عنوان کتابی به نام **الگوهای طراحی** در سال ۱۹۹۴منتشر شد
 
+<br>
 <div align="center">
 
 ![this is an image](https://github.com/amirb938/DesignPattern/blob/master/designPattern.jpg)
@@ -25,6 +26,7 @@
 
  * Behavioral
 
+<br>
 
 ## Creational (تکوینی یا ایجادی)
 
