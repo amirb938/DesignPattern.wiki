@@ -1,8 +1,7 @@
  **Is necessary**     
 * [SOLID](https://github.com/amirb938/DesignPattern/wiki/SOLID)
 
-
-  **Design Pattern**
+ **Design Pattern**
 * [Introduction](https://github.com/amirb938/DesignPattern/wiki/Design-Pattern)
 
 
