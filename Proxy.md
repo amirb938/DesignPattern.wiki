@@ -208,7 +208,9 @@ public class ProxyPatternDemo {
 ```
 </div>
 
+
 <div dir="ltr">
+Result
 
 ```java
 Loading test_10mb.jpg
