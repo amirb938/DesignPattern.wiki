@@ -153,6 +153,10 @@ public class ShoppingCartTest {
 ![image](https://user-images.githubusercontent.com/90691787/177106479-89537d67-b7fc-461c-8a90-18b53df16736.png)
 
 ## استراتژی در پایتون
+
+
+<div dir="rtl">
+
 ```
 from __future__ import annotations
 from abc import ABC, abstractmethod
