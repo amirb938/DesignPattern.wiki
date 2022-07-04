@@ -155,7 +155,7 @@ public class ShoppingCartTest {
 ## استراتژی در پایتون
 
 
-<div dir="rtl">
+<div dir="ltr">
 
 ```
 from __future__ import annotations
